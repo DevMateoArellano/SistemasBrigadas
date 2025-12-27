@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/SistemaBrigadas.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorComunidad.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorFamilia.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorGestionUsuarios.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorLogin.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorPersona.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorProfesional.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorRegistroMedico.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorRol.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorUsuario.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/controlador/ControladorVisita.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Comunidad.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/ComunidadDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Conexion.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Familia.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/FamiliaDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Persona.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/PersonaDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Profesional.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/ProfesionalDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/RegistroMedico.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/RegistroMedicoDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Rol.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/RolDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Usuario.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/UsuarioDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/Visita.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/VisitaDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/factory/EntidadFactory.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/interfaces/IDAO.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/interfaces/IEntidad.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/interfaces/IValidacion.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/observer/IObservador.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/observer/ISujeto.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/modelo/observer/SistemaNotificacion.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/BarraProgresoMejorada.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/EstilosConsistentes.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/GeneradorReportePDF.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/GeneradorReporteSimple.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/InicializadorBDAutomatico.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/LoggerAuditoria.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/NotificadorUI.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/MenuMejorado.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/SeguridadUtil.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/TablaMejorada.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/UIThemeManager.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/utilidades/ValidadorTiempoReal.java</file>
+            <file>file:/C:/Users/mateo/OneDrive/Escritorio/SistemaBrigadas/SistemaBrigadas/src/vista/FrmComunidad.java</file>
+        </group>
+    </open-files>
+</project-private>

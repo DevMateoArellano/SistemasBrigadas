@@ -1,0 +1,11 @@
+REPORTE DE COMUNIDADES
+=======================
+
+Fecha del reporte: 17/08/2025 19:29:17
+
+ID	Nombre	Ubicación	Tipo	Población
+--	------	---------	----	---------
+1	Alpc	alpc	alpc	12345
+asdasd	wqewqe	null	Urbana	123
+
+Total de comunidades: 2

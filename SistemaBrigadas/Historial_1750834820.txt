@@ -1,0 +1,8 @@
+Historial Médico - Cédula: 1750834820
+------------------------------------------------------
+Enfermedad: Gripe
+Diagnóstico: Tos Seca
+Observaciones: Guardar reposo y evitar el frio
+Fecha: 07/08/2005
+Profesional: Persona Natural
+------------------------------------------------------

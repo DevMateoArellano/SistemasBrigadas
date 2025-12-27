@@ -1,0 +1,17 @@
+=== Reporte de Profesionales ===
+Fecha: Sun Aug 17 22:05:31 GMT-05:00 2025
+---------------------------------
+
+Cédula: 12312312312
+Nombres: qsasda
+Apellidos: asdasd
+Especialidad: asdasdas
+Tipo: Médico
+Telefono: 
+Correo: 
+Experiencia: 
+Observaciones: 
+Estado: Activo
+Nivel Educativo: Universitario
+---------------------------------
+

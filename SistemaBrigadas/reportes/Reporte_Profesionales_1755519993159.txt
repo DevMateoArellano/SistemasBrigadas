@@ -1,0 +1,17 @@
+=== Reporte de Profesionales ===
+Fecha: Mon Aug 18 07:26:33 GMT-05:00 2025
+---------------------------------
+
+Cédula: 1234567890
+Nombres: Jose
+Apellidos: 
+Especialidad: Medico General
+Tipo: Doctor
+Telefono: 
+Correo: 
+Experiencia: 
+Observaciones: 
+Estado: Activo
+Nivel Educativo: Universitario
+---------------------------------
+

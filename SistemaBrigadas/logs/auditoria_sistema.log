@@ -1,0 +1,155 @@
+[2025-08-15 22:02:21] Usuario: test1 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:02:45] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:02:51] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:03:00] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:03:01] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:03:01] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:03:01] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:03:01] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:03:01] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:09:44] Usuario: test1 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Brigadista
+[2025-08-15 22:16:38] Usuario:  | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 22:16:51] Usuario: test1 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Brigadista
+[2025-08-15 23:13:16] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:13:56] Usuario: test1 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Brigadista
+[2025-08-15 23:17:55] Usuario: test1 | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-15 23:18:03] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:06] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:06] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:07] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:07] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:07] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:07] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:07] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-15 23:18:07] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:08:51] Usuario: test1 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Brigadista
+[2025-08-16 00:19:58] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:20:24] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:20:26] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:20:26] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:20:26] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:20:26] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:23:17] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 00:23:34] Usuario: Admin | Acción: CAMBIO_ROL | Detalles: Usuario: admin | Nuevo rol: Brigadista
+[2025-08-16 00:23:51] Usuario: Admin | Acción: CAMBIO_ROL | Detalles: Usuario: test1 | Nuevo rol: Administrador
+[2025-08-16 00:26:13] Usuario: test3 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 00:27:38] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Brigadista
+[2025-08-16 00:27:53] Usuario: admin | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-16 00:28:03] Usuario: test1 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 00:28:12] Usuario: Admin | Acción: CAMBIO_ROL | Detalles: Usuario: admin | Nuevo rol: Brigadista
+[2025-08-16 00:28:28] Usuario: Admin | Acción: CAMBIO_ROL | Detalles: Usuario: admin | Nuevo rol: Administrador
+[2025-08-16 00:28:33] Usuario: Admin | Acción: CAMBIO_ROL | Detalles: Usuario: test1 | Nuevo rol: Brigadista
+[2025-08-16 00:28:39] Usuario: test1 | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-16 00:28:45] Usuario: test1 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Brigadista
+[2025-08-16 00:36:18] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 00:38:16] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 00:38:33] Usuario: admin | Acción: CREAR_REPORTE | Detalles: ID: Reporte de Visitas
+[2025-08-16 00:38:36] Usuario: admin | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-16 01:01:51] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 01:03:32] Usuario: Sistema | Acción: CREAR_FAMILIA | Detalles: ID: asad
+[2025-08-16 01:40:18] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 02:40:09] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 02:42:34] Usuario: admin | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-16 02:44:46] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 02:54:00] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 02:56:57] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-16 02:57:00] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-16 02:58:13] Usuario: admin | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-16 03:02:53] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 15:25:47] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 15:32:07] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 15:32:40] Usuario: Administrador | Acción: MODIFICAR_USUARIO | Detalles: ID: test1
+[2025-08-17 15:33:58] Usuario: Administrador | Acción: CREAR_USUARIO | Detalles: ID: Test35
+[2025-08-17 15:36:50] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 15:37:13] Usuario: admin | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-17 15:37:21] Usuario: test35 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:23] Usuario: test35 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:24] Usuario: test35 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:38] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:39] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:40] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:40] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:40] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:47] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:37:50] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 15:38:33] Usuario: admin | Acción: LOGOUT | Detalles: Sesión cerrada
+[2025-08-17 15:38:42] Usuario: Test35 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:38:47] Usuario: Test35 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:38:53] Usuario: Test35 | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 15:39:48] Usuario: Test356 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Doctor
+[2025-08-17 15:43:12] Usuario: Test356 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Doctor
+[2025-08-17 16:07:18] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 16:07:23] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 16:07:53] Usuario: Sistema | Acción: CREAR_COMUNIDAD | Detalles: ID: 123
+[2025-08-17 16:08:27] Usuario: Sistema | Acción: CREAR_PERSONA | Detalles: ID: 1725140089
+[2025-08-17 16:15:29] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 16:15:52] Usuario: Sistema | Acción: CREAR_COMUNIDAD | Detalles: ID: 123
+[2025-08-17 16:25:42] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 16:32:50] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 16:46:17] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 16:48:12] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 17:03:12] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 17:03:26] Usuario: Sistema | Acción: CREAR_PERSONA | Detalles: ID: asdasd
+[2025-08-17 17:03:52] Usuario: Sistema | Acción: CREAR_COMUNIDAD | Detalles: ID: asdasd
+[2025-08-17 17:11:27] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 18:32:07] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 18:33:06] Usuario: Sistema | Acción: CREAR_PERSONA | Detalles: ID: 1725140000000
+[2025-08-17 18:51:38] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 18:51:40] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 18:51:51] Usuario: adminadmin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 18:51:59] Usuario: adminadmin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 19:28:12] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 19:28:14] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 19:28:15] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 19:28:15] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 19:28:15] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 19:28:15] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 19:28:34] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 19:29:17] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755476955604.txt
+[2025-08-17 19:29:18] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755476957324.txt
+[2025-08-17 19:34:37] Usuario: Test356 | Acción: LOGIN_EXITOSO | Detalles: Perfil: Doctor
+[2025-08-17 19:46:41] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 19:47:09] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755478026305.txt
+[2025-08-17 19:47:11] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755478029261.txt
+[2025-08-17 20:03:37] Usuario: adminadmin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:03:41] Usuario: adminadmin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:03:46] Usuario: adminadmiadminn | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:03:48] Usuario: adminadmiadminn | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:03:48] Usuario: adminadmiadminn | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:03:48] Usuario: adminadmiadminn | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:03:48] Usuario: adminadmiadminn | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:04:01] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 20:14:35] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 20:17:41] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 20:20:25] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:20:33] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 20:30:50] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 20:42:07] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 20:45:46] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 21:06:46] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 21:07:48] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755482862950.txt
+[2025-08-17 21:07:55] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755482868824.txt
+[2025-08-17 21:34:13] Usuario: admin | Acción: LOGIN_FALLIDO | Detalles: Motivo: Credenciales inválidas
+[2025-08-17 21:34:15] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 21:41:37] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 21:52:30] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 21:55:07] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 22:01:53] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 22:05:03] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 22:57:09] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:08:02] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:14:03] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:14:56] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:27:15] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:37:00] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:41:20] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:41:55] Usuario: Sistema | Acción: CREAR_PERSONA | Detalles: ID: 123123
+[2025-08-17 23:43:59] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-17 23:45:18] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755492288512.txt
+[2025-08-17 23:45:19] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755492318463.txt
+[2025-08-18 00:13:14] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-18 07:20:33] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-18 07:22:15] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador
+[2025-08-18 07:27:32] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755520049759.txt
+[2025-08-18 07:27:34] Usuario: Sistema | Acción: REPORTE | Detalles: Reporte de comunidades generado: Reporte_Comunidades_1755520052484.txt
+[2025-08-18 07:51:50] Usuario: admin | Acción: LOGIN_EXITOSO | Detalles: Perfil: Administrador

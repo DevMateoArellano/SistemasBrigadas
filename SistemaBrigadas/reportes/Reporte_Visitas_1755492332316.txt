@@ -1,0 +1,10 @@
+REPORTE DE VISITAS MÉDICAS
+============================
+
+Fecha del reporte: 17/08/2025 23:45:32
+
+ID	Comunidad	Fecha	Tipo	Estado
+--	---------	-----	----	------
+qweqwe	asfqwe	31/07/1997 00:00:00	weqweqw	PLANIFICADA
+
+Total de visitas: 1
